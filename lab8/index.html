@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!-- Практична робота №8. Тема 2: Портфоліо фотографа (HTML + CSS + JavaScript). Автор: Андреєва Ганна, група 21-ІСТ -->
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Портфоліо фотографа Ганни Андреєвої: галерея робіт, опис стилю та форма замовлення зйомки.">
+  <title>Ганна Андреєва – портфоліо фотографа</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a class="logo" href="#top">Ганна Андреєва</a>
+    <nav class="nav">
+      <a href="#about">Про мій стиль</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#order">Замовити зйомку</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button">Темна тема</button>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <h1>Світло, емоції та моменти</h1>
+      <p>Портфоліо фотографа з Луцька</p>
+      <a class="btn" href="#order">Замовити зйомку</a>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-text">
+        <h2>Мій стиль</h2>
+        <p>Я люблю природне світло та живі емоції. Мої фото – без зайвої постановки: тепла палітра, м’які тіні й увага до дрібних деталей.</p>
+        <p>Знімаю портрети, подорожі та міські пейзажі. Для мене найважливіше, щоб на фото було видно настрій моменту.</p>
+      </div>
+      <ul class="about-facts">
+        <li><strong>5+</strong> років досвіду</li>
+        <li><strong>120</strong> фотосесій</li>
+        <li><strong>3</strong> жанри зйомки</li>
+      </ul>
+    </section>
+
+    <section class="section" id="gallery">
+      <h2>Галерея</h2>
+      <div class="filters">
+        <button class="filter-btn active" type="button" data-filter="all">Усі</button>
+        <button class="filter-btn" type="button" data-filter="nature">Природа</button>
+        <button class="filter-btn" type="button" data-filter="city">Місто</button>
+        <button class="filter-btn" type="button" data-filter="portrait">Портрет</button>
+      </div>
+      <div class="gallery">
+        <figure data-category="nature"><img src="images/photo1.jpg" alt="Гори на світанку"><figcaption>Світанок у горах</figcaption></figure>
+        <figure class="wide" data-category="nature"><img src="images/photo2.jpg" alt="Море на заході сонця"><figcaption>Захід сонця над морем</figcaption></figure>
+        <figure data-category="city"><img src="images/photo3.jpg" alt="Нічне місто"><figcaption>Нічне місто</figcaption></figure>
+        <figure data-category="nature"><img src="images/photo4.jpg" alt="Ліс"><figcaption>Туманний ліс</figcaption></figure>
+        <figure data-category="city"><img src="images/photo5.jpg" alt="Боке вогнів"><figcaption>Боке вечірніх вогнів</figcaption></figure>
+        <figure class="wide" data-category="nature"><img src="images/photo6.jpg" alt="Дюни"><figcaption>Золоті дюни</figcaption></figure>
+        <figure class="wide" data-category="nature"><img src="images/photo7.jpg" alt="Осіннє поле"><figcaption>Осіннє поле</figcaption></figure>
+        <figure class="wide" data-category="portrait"><img src="images/photo8.jpg" alt="Портрет"><figcaption>Портрет у м’якому світлі</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="order">
+      <h2>Замовити зйомку</h2>
+      <form class="form" action="#" method="post" novalidate>
+        <div class="row">
+          <label>Ім’я
+            <input type="text" name="name" placeholder="Ваше ім’я" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" placeholder="name@example.com" required>
+          </label>
+        </div>
+        <div class="row">
+          <label>Телефон
+            <input type="tel" name="phone" placeholder="+380 __ ___ __ __">
+          </label>
+          <label>Тип зйомки
+            <select name="type">
+              <option>Портретна</option>
+              <option>Сімейна</option>
+              <option>Подієва</option>
+              <option>Love story</option>
+            </select>
+          </label>
+          <label>Бажана дата
+            <input type="date" name="date">
+          </label>
+        </div>
+        <label>Побажання
+          <textarea name="message" rows="4" placeholder="Розкажіть, яку зйомку ви хочете"></textarea>
+        </label>
+        <label class="check">
+          <input type="checkbox" name="agree" required> Погоджуюсь на обробку моїх даних
+        </label>
+        <button class="btn" type="submit">Надіслати заявку</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Ганна Андреєва · Луцьк</p>
+    <p>hanna.photo@example.com · +380 00 000 00 00</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
